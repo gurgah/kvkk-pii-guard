@@ -1,0 +1,17 @@
+Tek amaç açıklaması:
+AI sohbet arayüzlerine (ChatGPT, Claude, Gemini vb.) yapıştırılan metinlerdeki kişisel verileri (TC Kimlik, IBAN, kredi kartı vb.) tespit edip kullanıcıyı uyarmak ve maskeleme seçeneği sunmak.
+
+storage gerekçesi:
+Kullanıcının tercih ettiği ayarları (aktif/pasif veri tipleri, devre dışı siteler, istatistikler) tarayıcıda yerel olarak saklamak için kullanılır. Hiçbir veri dışarıya gönderilmez.
+
+activeTab gerekçesi:
+Kullanıcı popup'tan uzantıyı kontrol ettiğinde aktif sekmenin durumunu okumak için kullanılır.
+
+scripting gerekçesi:
+Kullanıcının manuel olarak eklediği özel domainlere ve "tüm sitelerde çalış" modu aktifken diğer sitelere content script inject etmek için kullanılır.
+
+Ana makine izni gerekçesi:
+ChatGPT, Claude, Gemini, DeepSeek, Grok gibi AI sohbet sitelerinde paste event'ini yakalayarak kişisel veri tespiti yapmak için bu sitelere erişim gereklidir. Uzantı yalnızca tanımlı AI domainlerinde çalışır.
+
+Uzak kod kullanıyor musunuz?
+Hayır, uzak kod iznini kullanmıyorum. (Tüm kod zip içinde, dışarıdan script yüklenmiyor.)

@@ -1,0 +1,34 @@
+kvkk-pii Guard, ChatGPT, Claude, Gemini, DeepSeek, Grok ve diğer AI sohbet arayüzlerine kişisel veri yapıştırmanızı engeller.
+
+Ne yapar?
+• Paste anında TC Kimlik, IBAN, kredi kartı, telefon, e-posta gibi kişisel verileri otomatik tespit eder
+• Sarı uyarı banner'ı ile sizi bilgilendirir
+• Tek tıkla maskeleme: kişisel veriler [TC_KIMLIK_x3f] gibi placeholder'lara dönüşür
+• AI cevabını aldıktan sonra geri alma ile orijinal verileri geri getirebilirsiniz
+
+Desteklenen veri tipleri:
+• TC Kimlik Numarası (checksum doğrulamalı)
+• IBAN (mod97 doğrulamalı)
+• Kredi Kartı (Luhn doğrulamalı)
+• Vergi Kimlik Numarası (VKN)
+• Telefon numarası
+• E-posta adresi
+• Pasaport numarası
+• IP adresi
+• Araç plakası
+
+Desteklenen AI siteleri:
+ChatGPT, Claude, Gemini, Google AI Studio, Copilot, DeepSeek, Grok, Perplexity, Poe, Mistral, Qwen, Meta AI, Cohere, HuggingFace, You.com, Pi.ai
+
+Özellikler:
+• Tamamen yerel çalışır — verileriniz hiçbir sunucuya gönderilmez
+• Regex tabanlı, hafif (<30KB), RAM tüketimi yok denecek kadar az
+• Site bazında geçici veya kalıcı devre dışı bırakma
+• Manuel site ekleme — kendi domainlerinizi de koruyun
+• "Tüm sitelerde çalış" modu ile tam koruma
+• Açık kaynak: github.com/gurgah/kvkk-pii-guard
+
+KVKK (6698 sayılı Kişisel Verilerin Korunması Kanunu) uyumluluğunuzu destekler. Çalışanların AI araçlarına farkında olmadan kişisel veri yapıştırmasını önler.
+
+Kurumsal kullanım:
+Google Workspace yöneticileri bu uzantıyı tüm şirket çalışanlarına otomatik olarak yükleyebilir. Google Admin Console üzerinden force-install yaparak çalışanların uzantıyı kaldırmasını engelleyebilir, kişisel veri sızıntısı riskini minimuma indirebilirsiniz. Ayrıntılar için: github.com/gurgah/kvkk-pii-guard

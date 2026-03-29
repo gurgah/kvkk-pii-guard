@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "kvkk-pii Guard",
+  "name": "KVKK Guard — AI PII Koruması",
   "version": "1.0.0",
   "description": "AI arayüzlerinde kişisel veri tespiti ve maskeleme — KVKK uyumu",
   "permissions": ["storage", "activeTab", "scripting"],
