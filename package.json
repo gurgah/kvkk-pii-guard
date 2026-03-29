@@ -1,0 +1,21 @@
+{
+  "name": "kvkk-pii-guard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "build:prod": "node esbuild.config.mjs --prod",
+    "dev": "node esbuild.config.mjs --watch",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "vendor:update": "bash scripts/vendor-update.sh"
+  },
+  "devDependencies": {
+    "chrome-types": "^0.1.327",
+    "esbuild": "^0.25.0",
+    "jsdom": "^29.0.1",
+    "typescript": "^5.4.0",
+    "vitest": "^4.1.2"
+  }
+}

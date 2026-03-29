@@ -1,0 +1,75 @@
+{
+  "manifest_version": 3,
+  "name": "kvkk-pii Guard",
+  "version": "1.0.0",
+  "description": "AI arayüzlerinde kişisel veri tespiti ve maskeleme — KVKK uyumu",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "optional_permissions": [],
+  "optional_host_permissions": ["https://*/*"],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*",
+    "https://aistudio.google.com/*",
+    "https://copilot.microsoft.com/*",
+    "https://www.perplexity.ai/*",
+    "https://poe.com/*",
+    "https://chat.deepseek.com/*",
+    "https://chat.qwenlm.ai/*",
+    "https://tongyi.aliyun.com/*",
+    "https://chat.mistral.ai/*",
+    "https://lechat.mistral.ai/*",
+    "https://grok.com/*",
+    "https://coral.cohere.com/*",
+    "https://huggingface.co/*",
+    "https://www.meta.ai/*",
+    "https://you.com/*",
+    "https://pi.ai/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://aistudio.google.com/*",
+        "https://copilot.microsoft.com/*",
+        "https://www.perplexity.ai/*",
+        "https://poe.com/*",
+        "https://chat.deepseek.com/*",
+        "https://chat.qwenlm.ai/*",
+        "https://tongyi.aliyun.com/*",
+        "https://chat.mistral.ai/*",
+        "https://lechat.mistral.ai/*",
+        "https://grok.com/*",
+        "https://coral.cohere.com/*",
+        "https://huggingface.co/*",
+        "https://www.meta.ai/*",
+        "https://you.com/*",
+        "https://pi.ai/*"
+      ],
+      "js": ["vendor/kvkk-pii.iife.js", "dist/content/main.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "background": {
+    "service_worker": "dist/background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "dist/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

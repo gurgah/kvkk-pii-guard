@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>kvkk-pii Guard</h1>
+    <label class="toggle">
+      <input type="checkbox" id="enabled-toggle" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <section class="section all-sites-section">
+    <div class="all-sites-row">
+      <div>
+        <span class="all-sites-label">Tüm web sitelerinde çalış</span>
+        <span class="all-sites-hint">Sadece AI siteleri yerine her yerde uyarır</span>
+      </div>
+      <label class="toggle toggle-sm">
+        <input type="checkbox" id="all-sites-toggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Veri Tipleri</h2>
+    <div id="entity-list"></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Siteler</h2>
+    <div id="custom-domains"></div>
+    <div class="add-domain-row">
+      <input type="text" id="new-domain-input" placeholder="ornek.com" spellcheck="false">
+      <button id="add-domain-btn" class="btn-add">Ekle</button>
+    </div>
+  </section>
+
+  <section class="section" id="disabled-section">
+    <h2 class="section-title">Devre Dışı Siteler</h2>
+    <div id="disabled-domains"></div>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
